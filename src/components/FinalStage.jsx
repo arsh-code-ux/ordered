@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion';
 import { FaCertificate, FaStar } from 'react-icons/fa';
+import receivedImg from '../recieved.jpg';
+import peoplesImg from '../peoples.jpg';
 
 const FinalStage = () => {
   const installationImages = [
@@ -46,7 +48,7 @@ const FinalStage = () => {
         {/* Delivery Handover */}
         <div className="bg-white rounded-lg overflow-hidden">
           <img 
-            src="/src/recieved.jpg" 
+            src={receivedImg} 
             alt="Couple receiving delivery at door"
             className="w-full h-64 object-cover"
           />
@@ -68,7 +70,7 @@ const FinalStage = () => {
         {/* Art Installation */}
         <div className="bg-white rounded-lg overflow-hidden">
           <img 
-            src="/src/peoples.jpg" 
+            src={peoplesImg} 
             alt="Professional installation team"
             className="w-full h-64 object-cover"
           />
